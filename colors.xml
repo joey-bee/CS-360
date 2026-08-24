@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#3D5A80</color>
+    <color name="primary_dark">#293241</color>
+    <color name="accent">#EE6C4D</color>
+    <color name="accent_dark">#D9552F</color>
+    <color name="success">#2A9D8F</color>
+    <color name="error_red">#E63946</color>
+    <color name="background">#F8F9FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Supporting tones for stock status and structure -->
+    <color name="stepper_bg">#EEF1F5</color>
+    <color name="stock_ok_bg">#E7F5F3</color>
+    <color name="stock_out_bg">#FDECEA</color>
+    <color name="divider">#E5E7EB</color>
+</resources>

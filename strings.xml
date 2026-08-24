@@ -1,0 +1,57 @@
+<resources>
+    <!-- App / branding -->
+    <string name="app_name">StockTrack</string>
+    <string name="login_title">📦 StockTrack</string>
+    <string name="login_subtitle">Warehouse inventory, simplified</string>
+
+    <!-- Login screen -->
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="button_login">Log In</string>
+    <string name="button_create_account">Create New Account</string>
+
+    <!-- Inventory screen -->
+    <string name="inventory_title">Inventory</string>
+    <string name="header_item">ITEM</string>
+    <string name="header_quantity">QTY</string>
+    <string name="header_actions">ACTIONS</string>
+    <string name="inventory_list_description">List of inventory items</string>
+    <string name="add_item_description">Add new item</string>
+    <string name="cd_increase">Increase quantity of %1$s</string>
+    <string name="cd_decrease">Decrease quantity of %1$s</string>
+    <string name="cd_delete">Delete %1$s</string>
+    <string name="cd_increase_button">Increase quantity</string>
+    <string name="cd_decrease_button">Decrease quantity</string>
+    <string name="cd_delete_button">Delete item</string>
+    <string name="status_in_stock">In stock</string>
+    <string name="status_out_of_stock">Out of stock</string>
+
+    <!-- Add item screen -->
+    <string name="add_item_screen_title">Add Item</string>
+    <string name="hint_item_name">Item name</string>
+    <string name="hint_item_quantity">Starting quantity</string>
+    <string name="button_save_item">Save Item</string>
+    <string name="button_cancel">Cancel</string>
+
+    <!-- SMS permission screen -->
+    <string name="sms_icon_description">Notifications</string>
+    <string name="sms_title">Stay in the loop</string>
+    <string name="sms_body">Allow StockTrack to send SMS alerts when an item in your inventory hits zero, so you never get caught short.</string>
+    <string name="button_allow_sms">Allow SMS Notifications</string>
+    <string name="button_not_now">Not now</string>
+    <string name="sms_enabled">✓ SMS notifications enabled</string>
+    <string name="sms_denied">SMS notifications are off. You can still use the app normally.</string>
+
+    <!-- Feedback / validation messages -->
+    <string name="msg_fill_all_fields">Please enter a username and password.</string>
+    <string name="msg_login_failed">Incorrect username or password.</string>
+    <string name="msg_account_created">Account created. You can now log in.</string>
+    <string name="msg_username_taken">That username is already taken.</string>
+    <string name="msg_enter_item_name">Please enter an item name.</string>
+    <string name="msg_item_added">Item added.</string>
+    <string name="msg_item_deleted">Item deleted.</string>
+
+    <!-- Low-inventory SMS alert (%1$s = item name) -->
+    <string name="sms_low_stock">StockTrack alert: \"%1$s\" is now OUT OF STOCK. Time to reorder.</string>
+    <string name="toast_low_stock">%1$s is out of stock — SMS alert sent.</string>
+</resources>
